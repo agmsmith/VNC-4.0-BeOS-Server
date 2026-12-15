@@ -526,6 +526,10 @@ static VNCKeyToUTF8Record VNCKeyToUTF8Array [] =
   {/* 0x00fd */ XK_yacute, 0, "ý"},
   {/* 0x00fe */ XK_thorn, 0, "þ"},
   {/* 0x00ff */ XK_ydiaeresis, 0, "ÿ"},
+  {/* 0x01d5 */ XK_Odoubleacute, 0, "\xc5\x90"}, // Ő
+  {/* 0x01d8 */ XK_Udoubleacute, 0, "\xc5\xb0"}, // Ű
+  {/* 0x01f5 */ XK_odoubleacute, 0, "\xc5\x91"}, // ő
+  {/* 0x01fb */ XK_udoubleacute, 0, "\xc5\xb1"}, // ű
   {/* 0x20ac */ XK_EuroSign, 0, "€"},
   {/* 0xFF08 */ XK_BackSpace, 30, UTF8_Backspace},
   {/* 0xFF09 */ XK_Tab, 38, UTF8_Tab},
