@@ -84,6 +84,8 @@ vncserver --log=*:stdout:1000
 
 Change History:
 
+Version 1.35, December 2026: adding LATIN2 - őŐűŰ (Hungarian)
+
 Version 1.34, October 2019: Increase a size limit so it can handle 8K pixel
 wide screens.  Formerly it was limited to 2048 pixels wide, which is barely
 enough for High Definition 1920x1080 screen sizes.  Comes in useful for
