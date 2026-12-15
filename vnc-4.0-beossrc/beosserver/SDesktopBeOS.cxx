@@ -214,6 +214,7 @@
 
 #define XK_MISCELLANY 1
 #define XK_LATIN1 1
+#define XK_LATIN2 1
 #define XK_CURRENCY 1
 #include <rfb/keysymdef.h>
 
